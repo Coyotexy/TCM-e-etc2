@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>União Soviética - War Thunder for Noobs</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="EstadosUnidos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+    <header>
+        <a href="index.html" class="logo-link">
+            <img src="Imagens/Logo.png" alt="Logo do site War Thunder for Noobs - Clique para voltar ao início">
+        </a>
+        <a href="Nacoes.html">Voltar</a>
+        <a href="Veiculos.html">Veículos</a>
+        <a href="Interface-do-Jogo.html">Interface do Jogo</a>
+        <a href="Dicas importantes.html">Dicas Importantes</a>
+
+        <div class="hamburguer" id="hamburguerMenu">
+            <button onclick="abreFecha()" aria-label="Abrir menu">
+                <i id="hamburguer" class="fa fa-bars introducao" aria-hidden="true"></i>
+            </button>
+            <div class="hamburguermostrar" id="submenu">
+                <a href="BatalhasSimulacao.html">Batalhas Simulação</a>
+                <a href="Maisconteudos.html">Mais conteúdos</a>
+                <a href="GuiasAvancados.html">Guias Avançados</a>
+                <a href="Novidades.html">Novidades</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="nation-header">
+            <div class="nation-flag">
+                <img src="Imagens/BandeiraRussia.png" alt="Bandeira da União Soviética">
+            </div>
+            <div class="nation-info">
+                <h1>União Soviética</h1>
+                <p class="nation-slogan">"Força, Resistência e Simplicidade"</p>
+                <div class="nation-stats">
+                    <div class="stat">
+                        <span class="stat-value">★★★★☆</span>
+                        <span class="stat-label">Força Aérea</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">★★★★★</span>
+                        <span class="stat-label">Força Terrestre</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">★★★☆☆</span>
+                        <span class="stat-label">Força Naval</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">★★☆☆☆</span>
+                        <span class="stat-label">Dificuldade</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="nation-intro">
+            <h2>Visão Geral</h2>
+            <p>
+                A União Soviética é conhecida em War Thunder por seus tanques resistentes, poderosos canhões
+                e aeronaves duráveis. Seu foco está na força bruta e na capacidade de resistir a grandes danos,
+                tornando-a uma excelente escolha para jogadores que preferem combates diretos e agressivos.
+            </p>
+            <div class="playstyle">
+                <h3>Estilo de Jogo Recomendado</h3>
+                <p>
+                    Os veículos soviéticos se destacam pelo <strong>poder de fogo devastador</strong> e
+                    <strong>blindagem inclinada eficiente</strong>. O ponto fraco costuma ser a mira e a recarga
+                    mais lenta, então o ideal é adotar uma abordagem ofensiva com posicionamento estratégico.
+                </p>
+            </div>
+        </section>
+
+        <section class="vehicle-types">
+            <h2>Tipos de Veículos</h2>
+
+            <div class="vehicle-category">
+                <div class="category-header">
+                    <i class="fa fa-fighter-jet" aria-hidden="true"></i>
+                    <h3>Força Aérea</h3>
+                </div>
+                <div class="category-content">
+                    <div class="vehicle-list">
+                        <div class="vehicle-item">
+                            <h4>Caças</h4>
+                            <p><strong>Exemplos:</strong> Yak-3, La-7, MiG-15</p>
+                            <p><strong>Características:</strong> Alta manobrabilidade, ótimo desempenho em baixas altitudes, canhões potentes</p>
+                        </div>
+                        <div class="vehicle-item">
+                            <h4>Caças-Bombardeiros</h4>
+                            <p><strong>Exemplos:</strong> IL-2 Sturmovik, Su-6, MiG-27</p>
+                            <p><strong>Características:</strong> Resistentes, armamento pesado, excelente para apoio terrestre</p>
+                        </div>
+                        <div class="vehicle-item">
+                            <h4>Bombardeiros</h4>
+                            <p><strong>Exemplos:</strong> Pe-8, Tu-2, Tu-4</p>
+                            <p><strong>Características:</strong> Boa capacidade de carga, lentos mas duráveis, bombardeios precisos</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="vehicle-category">
+                <div class="category-header">
+                    <i class="fa fa-tank" aria-hidden="true"></i>
+                    <h3>Força Terrestre</h3>
+                </div>
+                <div class="category-content">
+                    <div class="vehicle-list">
+                        <div class="vehicle-item">
+                            <h4>Tanques Médios</h4>
+                            <p><strong>Exemplos:</strong> T-34, T-44, T-54</p>
+                            <p><strong>Características:</strong> Boa mobilidade, blindagem inclinada e canhões eficazes</p>
+                        </div>
+                        <div class="vehicle-item">
+                            <h4>Tanques Pesados</h4>
+                            <p><strong>Exemplos:</strong> KV-1, IS-2, IS-4M</p>
+                            <p><strong>Características:</strong> Blindagem extremamente resistente, poder de fogo imenso, lentos</p>
+                        </div>
+                        <div class="vehicle-item">
+                            <h4>Caça-Tanques</h4>
+                            <p><strong>Exemplos:</strong> SU-85, SU-152, ISU-122</p>
+                            <p><strong>Características:</strong> Canhões potentes, baixa mobilidade e blindagem frontal espessa</p>
+                        </div>
+                        <div class="vehicle-item">
+                            <h4>Veículos Leves</h4>
+                            <p><strong>Exemplos:</strong> BT-7, T-50, PT-76</p>
+                            <p><strong>Características:</strong> Alta velocidade, boa manobrabilidade, armamento leve</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="vehicle-category">
+                <div class="category-header">
+                    <i class="fa fa-ship" aria-hidden="true"></i>
+                    <h3>Força Naval</h3>
+                </div>
+                <div class="category-content">
+                    <div class="vehicle-list">
+                        <div class="vehicle-item">
+                            <h4>Contratorpedeiros</h4>
+                            <p><strong>Exemplos:</strong> Gnevny, Soobrazitelny</p>
+                            <p><strong>Características:</strong> Canhões rápidos, bom poder ofensivo, defesas médias</p>
+                        </div>
+                        <div class="vehicle-item">
+                            <h4>Cruzadores</h4>
+                            <p><strong>Exemplos:</strong> Kirov, Chapayev</p>
+                            <p><strong>Características:</strong> Forte poder de fogo, duráveis, versáteis</p>
+                        </div>
+                        <div class="vehicle-item">
+                            <h4>Navios de Suporte</h4>
+                            <p><strong>Exemplos:</strong> Pr.191, MPK-122</p>
+                            <p><strong>Características:</strong> Ágeis, com defesas antiaéreas e funções de apoio costeiro</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="tips-strategies">
+            <h2>Dicas e Estratégias</h2>
+            <div class="strategy-grid">
+                <div class="strategy-card">
+                    <h4>🛡️ Blindagem Inclinada</h4>
+                    <p>Use o ângulo dos tanques soviéticos para ricochetear projéteis inimigos e sobreviver mais tempo.</p>
+                </div>
+                <div class="strategy-card">
+                    <h4>💣 Ataques Agressivos</h4>
+                    <p>Avance de forma decisiva — a blindagem soviética suporta fogo intenso, ideal para combates diretos.</p>
+                </div>
+                <div class="strategy-card">
+                    <h4>🎯 Canhões Poderosos</h4>
+                    <p>Priorize tiros precisos: mesmo um disparo bem colocado pode destruir inimigos com um golpe.</p>
+                </div>
+                <div class="strategy-card">
+                    <h4>🛩️ Apoio Aéreo</h4>
+                    <p>Combine tanques e aviões como o IL-2 para dominar o campo de batalha com ataques coordenados.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="recommended-vehicles">
+            <h2>Veículos Recomendados para Iniciantes</h2>
+            <div class="recommended-grid">
+                <div class="recommended-card">
+                    <h4>T-34 (3.7)</h4>
+                    <p>Tanque médio ágil, blindado e com excelente canhão — símbolo da doutrina soviética.</p>
+                </div>
+                <div class="recommended-card">
+                    <h4>IL-2 Sturmovik (3.0)</h4>
+                    <p>Aeronave de ataque terrestre resistente com poder destrutivo impressionante contra tanques.</p>
+                </div>
+                <div class="recommended-card">
+                    <h4>KV-1 (4.0)</h4>
+                    <p>Tanque pesado com blindagem quase impenetrável e ótimo desempenho defensivo.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Desenvolvido por: Leonardo Brandão Leal Diniz</p>
+        <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fa fa-facebook"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa fa-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa fa-youtube"></i></a>
+        </div>
+    </footer>
+
+    <script src="hamburguer.js"></script>
+</body>
+
+</html>

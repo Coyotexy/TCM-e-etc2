@@ -199,7 +199,7 @@
     gap: 20px;
 }
 
-.recommended-card {
+.card-recomendado {
     background: linear-gradient(135deg, #3c3b6e, #2c2b5e);
     color: white;
     padding: 25px;
@@ -254,4 +254,78 @@
     .vehicle-item {
         padding: 12px;
     }
+}
+
+/* RESPONSIVIDADE ITALIA E DEMAIS NAÇÕES */
+@media (max-width: 900px) {
+  .cabecalho-nacao {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    padding: 20px 5px;
+  }
+  .bandeira-nacao-cabecalho {
+    margin-right: 0;
+    margin-bottom: 16px;
+    justify-content: center;
+    text-align: center;
+  }
+  .informacoes-nacao h1 {
+    font-size: 2rem;
+  }
+  .estatisticas-nacao {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+  }
+}
+@media (max-width: 768px) {
+  .cabecalho-nacao {
+    padding: 10px 2px;
+  }
+  .bandeira-nacao-cabecalho img {
+    width: 130px !important;
+    height: auto !important;
+  }
+  .categoria-veiculo,
+  .conteudo-categoria {
+    padding: 10px 0 !important;
+  }
+  .lista-veiculos {
+    flex-direction: column !important;
+    gap: 15px;
+  }
+  .item-veiculo {
+    min-width: 120px;
+    font-size: 1rem;
+    padding: 11px;
+  }
+  .grade-estrategias, .grade-recomendados {
+    flex-direction: column !important;
+    display: flex !important;
+    gap: 16px !important;
+    align-items: stretch !important;
+  }
+}
+@media(max-width: 480px) {
+  .informacoes-nacao h1 {
+    font-size: 1.2rem;
+  }
+  .categoria-veiculo {
+    padding: 3px !important;
+  }
+  .item-veiculo {
+    font-size: 0.97rem;
+    padding: 6px;
+  }
+  .cabecalho-nacao {
+    padding: 0 1px;
+  }
+  .slogan-nacao {
+    font-size: 0.9rem;
+  }
+  .estatistica, .valor-estatistica, .rotulo-estatistica {
+    font-size: 0.85rem !important;
+  }
 }
